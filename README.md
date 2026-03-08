@@ -1,2 +1,3 @@
 # Punam-physics
-This is my first git repository
+This Is My First Git Repository
+Aurthor - Punam Das
